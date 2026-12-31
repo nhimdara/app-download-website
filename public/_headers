@@ -1,0 +1,4 @@
+/download/*.apk
+  Content-Type: application/vnd.android.package-archive
+  Content-Disposition: attachment; filename="Kalbe-Product.apk"
+  X-Content-Type-Options: nosniff
